@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "basketballscraper"
+version = "0.1.0"
+description = "Modular basketball scraper for NBA and NCAA"
+authors = [{name = "BasketballScraper", email = ""}]
+requires-python = ">=3.10"
+dependencies = [
+    "requests",
+    "beautifulsoup4",
+    "pandas",
+]
+
+[project.urls]
+homepage = ""

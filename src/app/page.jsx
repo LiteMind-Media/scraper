@@ -21,6 +21,7 @@ export default function Page() {
         subtitle={"Pick a live tool below. More sports are coming soon."}
       />
       <Container>
+        <div className="max-w-6xl mx-auto">
         <section className="space-y-8">
           <div className="rounded-2xl border bg-white p-6">
             <div className="flex items-center justify-between">
@@ -169,6 +170,7 @@ export default function Page() {
             </ul>
           </div>
         </section>
+        </div>
       </Container>
     </div>
   );

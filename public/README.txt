@@ -1,0 +1,1 @@
+Place static assets here. Next.js will serve files in this folder at the root path, e.g. /logo.png, /icon.png.

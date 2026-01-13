@@ -3,6 +3,10 @@ import "./globals.css";
 export const metadata = {
   title: "Live Sports Calculator",
   description: "Run live totals preview locally",
+  icons: {
+    icon: "/icon.png",
+    apple: "/apple-icon.png",
+  },
 };
 
 export default function RootLayout({ children }) {
